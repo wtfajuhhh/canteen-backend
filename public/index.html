@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CanteenBurg – College Canteen Menu</title>
+    <meta name="description"
+        content="CanteenBurg College Canteen – Affordable, healthy, and delicious meals for students. Order online and save with Smart Combos.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ═══════════ NAVBAR ═══════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">🍽️</span>
+                <span class="logo-text">Canteen<span class="logo-accent">Burg</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#combos" class="nav-link">Smart Combos</a></li>
+                <li><a href="#app-discount" class="nav-link">Discounts</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="search-wrapper" id="searchWrapper">
+                    <input type="text" class="search-input" id="searchInput" placeholder="Search menu...">
+                    <button class="search-toggle" id="searchToggle" aria-label="Search">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <circle cx="11" cy="11" r="8" />
+                            <path d="m21 21-4.3-4.3" />
+                        </svg>
+                    </button>
+                    <div class="search-results" id="searchResults"></div>
+                </div>
+                <button class="cart-btn" id="cartBtn" aria-label="Cart">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1" />
+                        <circle cx="20" cy="21" r="1" />
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ═══════════ HERO ═══════════ -->
+    <header class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-orb hero-orb-1"></div>
+            <div class="hero-orb hero-orb-2"></div>
+            <div class="hero-orb hero-orb-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">🎓 Made for Students, by Students</div>
+            <h1 class="hero-title">
+                Your Campus<br>
+                <span class="hero-gradient-text">Kitchen</span>
+            </h1>
+            <p class="hero-subtitle">Delicious meals that fit your schedule & budget. Order ahead, skip the queue, and
+                fuel your day the smart way.</p>
+            <div class="hero-actions">
+                <a href="#menu" class="btn btn-primary">
+                    <span>Explore Menu</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="m6 9 6 6 6-6" />
+                    </svg>
+                </a>
+                <a href="#combos" class="btn btn-outline">
+                    <span>Smart Combos</span>
+                    <span class="combo-badge">Save 20%</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">40+</span>
+                    <span class="stat-label">Menu Items</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">₹15</span>
+                    <span class="stat-label">Starting Price</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">10%</span>
+                    <span class="stat-label">App Discount</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-food food-1">🍛</div>
+            <div class="floating-food food-2">🍔</div>
+            <div class="floating-food food-3">🥗</div>
+            <div class="floating-food food-4">☕</div>
+            <div class="floating-food food-5">🍟</div>
+            <div class="floating-food food-6">🥤</div>
+        </div>
+    </header>
+
+    <!-- ═══════════ DIGITAL DISCOUNT BANNER ═══════════ -->
+    <section class="discount-banner" id="app-discount">
+        <div class="container">
+            <div class="discount-content">
+                <div class="discount-icon">📱</div>
+                <div class="discount-text">
+                    <h3>Order Digitally & Save!</h3>
+                    <p>Get <strong>10% OFF</strong> on all orders placed through our digital kiosk or app. Plus, skip
+                        the queue!</p>
+                </div>
+                <div class="discount-code">
+                    <span class="code-label">Use Code</span>
+                    <span class="code-value">SMART10</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ MENU SECTION ═══════════ -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Menu</span>
+                <h2 class="section-title">What's <span class="gradient-text">Cooking</span> Today?</h2>
+                <p class="section-desc">Fresh, affordable, and made with love. Filter by your dietary preference below.
+                </p>
+            </div>
+
+            <!-- Category Tabs -->
+            <div class="category-tabs" id="categoryTabs">
+                <button class="tab active" data-category="breakfast">
+                    <span class="tab-icon">🌅</span>
+                    <span class="tab-label">Breakfast</span>
+                </button>
+                <button class="tab" data-category="lunch">
+                    <span class="tab-icon">🍱</span>
+                    <span class="tab-label">Lunch</span>
+                </button>
+                <button class="tab" data-category="snacks">
+                    <span class="tab-icon">🍟</span>
+                    <span class="tab-label">Snacks</span>
+                </button>
+                <button class="tab" data-category="beverages">
+                    <span class="tab-icon">🧋</span>
+                    <span class="tab-label">Soft Drinks</span>
+                </button>
+            </div>
+
+            <!-- Filter Tags -->
+            <div class="filter-tags">
+                <button class="filter-tag active" data-filter="all">All</button>
+                <button class="filter-tag" data-filter="veg">🌱 Vegetarian</button>
+                <button class="filter-tag" data-filter="vegan">🌿 Vegan</button>
+                <button class="filter-tag" data-filter="healthy">🥗 Healthy</button>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid" id="menuGrid">
+                <!-- Items loaded via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ SMART COMBOS ═══════════ -->
+    <section class="combos-section" id="combos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">🔥 Best Value</span>
+                <h2 class="section-title">Smart <span class="gradient-text">Combos</span></h2>
+                <p class="section-desc">Curated meal combos designed for student budgets. Save up to 30% on combo
+                    orders!</p>
+            </div>
+            <div class="combos-grid" id="combosGrid">
+                <!-- Combos loaded via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ ABOUT / FEATURES ═══════════ -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Why CanteenBurg?</span>
+                <h2 class="section-title">More Than a <span class="gradient-text">Canteen</span></h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Student Pricing</h3>
+                    <p>All items priced between ₹15–₹80. Every meal fits your pocket.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🥗</div>
+                    <h3>Healthy Options</h3>
+                    <p>Calorie info on every item. Salads, smoothies & low-cal meals available.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Quick Service</h3>
+                    <p>Order via app or kiosk. Your food is ready when you are.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌱</div>
+                    <h3>Veg & Vegan</h3>
+                    <p>Wide variety of vegetarian and vegan options clearly labeled.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Digital First</h3>
+                    <p>10% off on digital orders. Real-time menu updates & order tracking.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">♻️</div>
+                    <h3>Eco-Friendly</h3>
+                    <p>Biodegradable packaging. Bring your own container for extra 5% off!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ CART SIDEBAR ═══════════ -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Order</h3>
+            <button class="cart-close" id="cartClose" aria-label="Close cart">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 6 6 18" />
+                    <path d="m6 6 12 12" />
+                </svg>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty">
+                <span class="cart-empty-icon">🛒</span>
+                <p>Your cart is empty</p>
+                <span>Browse the menu and add your favorites!</span>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display:none;">
+            <div class="cart-total">
+                <span>Total</span>
+                <span class="cart-total-amount" id="cartTotal">₹0</span>
+            </div>
+            <div class="cart-discount-note">💡 Use code <strong>SMART10</strong> for 10% off at checkout</div>
+            <button class="btn btn-primary btn-full" id="checkoutBtn">Place Order</button>
+        </div>
+    </aside>
+
+    <!-- ═══════════ FOOTER ═══════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="logo-icon">🍽️</span>
+                    <span class="logo-text">Canteen<span class="logo-accent">Burg</span></span>
+                    <p>Fueling campus life, one meal at a time.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#menu">Menu</a>
+                    <a href="#combos">Smart Combos</a>
+                    <a href="#app-discount">Discounts</a>
+                    <a href="#about">About</a>
+                </div>
+                <div class="footer-hours">
+                    <h4>Canteen Hours</h4>
+                    <p>☀️ Breakfast: 7:30 AM – 10:00 AM</p>
+                    <p>🍱 Lunch: 12:00 PM – 3:00 PM</p>
+                    <p>🍟 Snacks: 4:00 PM – 6:00 PM</p>
+                    <p>🧋 Soft Drinks: All Day</p>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p>📍 Main Campus, Block A</p>
+                    <p>📞 +91 98765 43210</p>
+                    <p>✉️ canteen@canteenburg.edu</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CanteenBurg College Canteen. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <span class="toast-icon">✅</span>
+        <span class="toast-message" id="toastMessage">Item added to cart!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
